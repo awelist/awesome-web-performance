@@ -43,6 +43,7 @@
 - [GTmetrix](https://gtmetrix.com/) - Website performance testing and monitoring.
 - [Pingdom](https://www.pingdom.com/) - Uptime and performance monitoring.
 - [PerfBudget](https://perf-budget.com/) - Set and track performance budgets.
+- [Webmitki Core Web Vitals](https://webmitki.com/tr/araclar/site-hizi/) - Interpret existing LCP, INP and CLS measurements in Turkish and identify tied priorities.
 
 ## Optimization Techniques
 
