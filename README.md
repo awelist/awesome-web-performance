@@ -43,6 +43,7 @@
 - [GTmetrix](https://gtmetrix.com/) - Website performance testing and monitoring.
 - [Pingdom](https://www.pingdom.com/) - Uptime and performance monitoring.
 - [PerfBudget](https://perf-budget.com/) - Set and track performance budgets.
+- [EOSITE Speed Audit](https://eosite.com/tools/speed-audit/) - Free, zero-signup origin TTFB, HTML payload, and security header analyzer.
 
 ## Optimization Techniques
 
