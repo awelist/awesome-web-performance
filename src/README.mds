@@ -1,41 +1,94 @@
-doc "Awesome Name" {
+doc "Awesome Web Performance" {
   badges [
     custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
     custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
     custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
     custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
     custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
-  |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
-  |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | > A curated list of awesome resources, tools, and tips to improve web performance.
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
-    |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+  section "General Resources" {
+    | - [Web Performance 101](https://3perf.com/talks/web-perf-101/) - Introduction to web performance.
+    | - [Google Web Fundamentals: Performance](https://developers.google.com/web/fundamentals/performance) - Comprehensive guide to web performance.
+    | - [MDN Web Docs: Performance](https://developer.mozilla.org/en-US/docs/Web/Performance) - Web performance documentation by Mozilla.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
+  section "Performance Metrics" {
+    | - [Core Web Vitals](https://web.dev/vitals/) - Google's essential metrics for user experience.
+    | - [Lighthouse Metrics](https://developers.google.com/web/tools/lighthouse) - Google Lighthouse metrics for web performance.
+    | - [TTFB (Time to First Byte)](https://www.keycdn.com/support/ttfb) - Explanation and importance of TTFB.
+  }
+
+  section "Performance Tools" {
+    | - [Google Lighthouse](https://developers.google.com/web/tools/lighthouse) - Automated tool for improving the quality of web pages.
+    | - [WebPageTest](https://www.webpagetest.org/) - Detailed performance testing with real browsers.
+    | - [GTmetrix](https://gtmetrix.com/) - Website performance testing and monitoring.
+    | - [Pingdom](https://www.pingdom.com/) - Uptime and performance monitoring.
+    | - [PerfBudget](https://perf-budget.com/) - Set and track performance budgets.
+  }
+
+  section "Optimization Techniques" {
+    section "Network Optimization" {
+      | - [Critical Rendering Path](https://developers.google.com/web/fundamentals/performance/critical-rendering-path) - Understanding and optimizing the critical rendering path.
+      | - [HTTP/2](https://developers.google.com/web/fundamentals/performance/http2) - How HTTP/2 improves performance.
+      | - [Image Optimization](https://imageoptim.com/) - Tools and techniques for optimizing images.
+    }
+
+    section "Frontend Optimization" {
+      | - [Lazy Loading](https://developer.mozilla.org/en-US/docs/Web/Performance/Lazy_loading) - Techniques to delay loading of non-critical resources.
+      | - [Code Splitting](https://webpack.js.org/guides/code-splitting/) - Splitting your code for faster load times.
+      | - [Minification](https://developers.google.com/speed/docs/insights/MinifyResources) - Minifying HTML, CSS, and JS.
+    }
+
+    section "Backend Optimization" {
+      | - [Server-Side Rendering (SSR)](https://developers.google.com/web/updates/2019/02/rendering-on-the-web) - How SSR can improve performance.
+      | - [Caching Strategies](https://developers.google.com/web/fundamentals/performance/optimizing-content-efficiency/http-caching) - Using cache to speed up content delivery.
+      | - [Content Delivery Networks (CDN)](https://www.cloudflare.com/learning/cdn/what-is-a-cdn/) - How CDNs can improve performance.
     }
   }
 
-  section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+  section "Performance Budgeting" {
+    | - [Setting a Performance Budget](https://web.dev/performance-budgets-101/) - How to set and manage performance budgets.
+    | - [Performance Budget Calculator](https://perfbudget.io/) - Tool for calculating performance budgets.
+  }
+
+  section "Case Studies" {
+    | - [Pinterest](https://medium.com/@Pinterest_Engineering/driving-user-growth-with-performance-improvements-cfc50dafadd7) - Pinterest's approach to improving performance.
+    | - [The Guardian](https://www.guardsquare.com/blog/how-we-improved-our-web-performance-by-90-percent) - How The Guardian improved their web performance.
+  }
+
+  section "Blogs & Newsletters" {
+    | - [Web.Dev Blog](https://web.dev/blog/) - Official blog for web development and performance tips.
+    | - [CSS Tricks](https://css-tricks.com/tag/performance/) - Articles related to web performance.
+    | - [PerfPlanet](http://perfplanet.com/) - Performance tips, tricks, and articles.
+  }
+
+  section "Books" {
+    | - *[High Performance Browser Networking](https://hpbn.co/)* by Ilya Grigorik - A book on how browsers interact with the network.
+    | - *[Web Performance in Action](https://www.manning.com/books/web-performance-in-action)* by Jeremy Wagner - Practical techniques for improving web performance.
+    | - *[Designing for Performance](http://designingforperformance.com/)* by Lara Hogan - Techniques for a faster, more efficient web.
+  }
+
+  section "Talks & Videos" {
+    | - [Designing for Performance](https://vimeo.com/106599453) - Talk by Lara Hogan.
+    | - [Web Performance Made Easy](https://www.youtube.com/watch?v=RWLzUnESylc) - Google I/O talk on web performance.
+    | - [The Cost of JavaScript](https://www.youtube.com/watch?v=_bzqF05xsC4) - Google Chrome Developers talk on JS performance.
+  }
+
+  section "Communities" {
+    | - [PerfPlanet Slack](https://perfplanet.slack.com/) - Slack community for web performance.
+    | - [r/webdev](https://www.reddit.com/r/webdev/) - Reddit community with discussions on web performance.
+  }
+
+  section "Courses & Tutorials" {
+    | - [Udacity: Website Performance Optimization](https://www.udacity.com/course/website-performance-optimization--ud884) - Free course on web performance.
+    | - [Frontend Masters: Web Performance](https://frontendmasters.com/courses/web-performance/) - In-depth course on web performance optimization.
   }
 
   section "Contribute" {
@@ -46,16 +99,5 @@ doc "Awesome Name" {
 
   section "License" {
     | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
   }
 }
