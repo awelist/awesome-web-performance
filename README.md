@@ -1,27 +1,29 @@
-# Awesome Web Performance [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome)
+# Awesome Web Performance
 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
-> A curated list of awesome resources, tools, and tips to improve web performance.
 
-## Contents
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+
+## Table of Contents
 
 - [General Resources](#general-resources)
 - [Performance Metrics](#performance-metrics)
 - [Performance Tools](#performance-tools)
 - [Optimization Techniques](#optimization-techniques)
+  - [Network Optimization](#network-optimization)
+  - [Frontend Optimization](#frontend-optimization)
+  - [Backend Optimization](#backend-optimization)
 - [Performance Budgeting](#performance-budgeting)
 - [Case Studies](#case-studies)
-- [Blogs & Newsletters](#blogs--newsletters)
+- [Blogs & Newsletters](#blogs-newsletters)
 - [Books](#books)
-- [Talks & Videos](#talks--videos)
+- [Talks & Videos](#talks-videos)
 - [Communities](#communities)
-- [Courses & Tutorials](#courses--tutorials)
+- [Courses & Tutorials](#courses-tutorials)
+- [Contribute](#contribute)
+- [License](#license)
+
+> A curated list of awesome resources, tools, and tips to improve web performance.
 
 ## General Resources
 
