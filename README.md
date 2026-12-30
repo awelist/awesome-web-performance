@@ -58,6 +58,7 @@
 - [Lazy Loading](https://developer.mozilla.org/en-US/docs/Web/Performance/Lazy_loading) — Techniques to delay loading of non-critical resources.
 - [Code Splitting](https://webpack.js.org/guides/code-splitting/) — Splitting your code for faster load times.
 - [Minification](https://developers.google.com/speed/docs/insights/MinifyResources) — Minifying HTML, CSS, and JS.
+- [Web Workers](https://html5advent.com/guides/web-workers) - Move heavy JavaScript off the main thread: what a worker can and cannot reach, why postMessage copies, and how transferring an ArrayBuffer avoids the copy.
 
 ### Backend Optimization
 
